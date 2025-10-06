@@ -1,0 +1,11 @@
+{
+  "name": "blog-intro",
+  "type": "module",
+  "scripts": {
+    "build": "ori copy src/site.ori, clear files:build",
+    "start": "ori serve watch src, =debug src/site.ori"
+  },
+  "devDependencies": {
+    "@weborigami/origami": "^0.5.5"
+  }
+}

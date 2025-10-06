@@ -1,0 +1,8 @@
+// A page for a single post
+(post) => page.ori({
+  title: post.title
+  _body: Tree.indent`
+    <h1>${ post.title }</h1>
+    ${ post._body }
+  `
+})

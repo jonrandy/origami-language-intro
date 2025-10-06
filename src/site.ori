@@ -1,0 +1,13 @@
+// Define the site structure
+{
+  assets/
+  index.html = indexPage.ori(postData.ori)
+
+  posts/ = Tree.map(postData.ori, {
+    extension: "->.html"
+    value: postPage.ori
+  })
+
+  feed.json = Tree.json(feed.ori(postData.ori))
+  feed.xml = Origami.rss(feed.json)
+}
